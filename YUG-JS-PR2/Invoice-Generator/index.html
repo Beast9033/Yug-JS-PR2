@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bill Invoice</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <div class="invoice">
+      <header>
+        <h1>INVOICE</h1>
+        <div class="company">
+          <p><strong>SpaceX Limited Inc.</strong></p>
+          <p>California US.</p>
+          <p>+91 90339 90339 | yugpatel@spacex.com</p>
+        </div>
+      </header>
+
+      <section class="bill-info">
+        <div>
+          <p><strong>Bill No:</strong> <span id="billNo">001</span></p>
+        </div>
+      </section>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Qty</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody id="items">
+          <tr>
+            <td><input type="text" id="pname" /></td>
+            <td><input type="number" id="qty" /></td>
+            <td><input type="number" id="price" /></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <section class="summary">
+        <p>Total: <span id="final_total">0</span></p>
+        <p>Discount (10%): <span id="disc">0</span></p>
+        <h2>Grand Total: <span id="final">0</span></h2>
+      </section>
+    </div>
+
+    <script src="./JS/main.js"></script>
+  </body>
+</html>
